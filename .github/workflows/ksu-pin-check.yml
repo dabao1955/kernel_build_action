@@ -142,7 +142,7 @@ jobs:
 
       - name: Setup pnpm
         if: steps.bump.outputs.changed == 'true'
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
 
       - name: Setup Node.js
         if: steps.bump.outputs.changed == 'true'
